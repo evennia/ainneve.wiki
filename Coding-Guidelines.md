@@ -1,4 +1,4 @@
-We use PEP8 for everything in the Ainneve codebase.
+This will outline the key pieces of how to code for Ainneve and make sure your code fits the formatting standards.
 
 # PEP8
 Some highlights of this:
@@ -6,7 +6,12 @@ Some highlights of this:
 * A blank line at the end of every file (no whitespace on this line)
 * 75 characters per line maximum
 
-There are some other pieces that are fairly nitpicky. If you are going to make serious code contributions, just google PEP8.
+There are some other pieces that are fairly nitpicky. If you are going to make serious code contributions, please read up in full: https://www.python.org/dev/peps/pep-0008/
+
+# Naming Convention
+Per allowed conventions by PEP8, we use lowercase and lower_case_with_underscore. All method names are lower_case_with_underscore and data in lists, dicts, etc are simply lowercase, as well as the variable names.
+
+If data may be presented to the user as-is, please format it appropriately for reading.
 
 # Sublime Text
 Sublime Text 3 with Anaconda will automatically give you PEP8 errors as you code. You can follow this tutorial if using ST3: https://realpython.com/blog/python/setting-up-sublime-text-3-for-full-stack-python-development/
