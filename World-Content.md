@@ -24,3 +24,5 @@ Steep mountains front its West and North coast. Deep caves lie under the norther
 The Kingdom of Man rules in the South and the East. The Dwarf Lords hold power in the West, and the race of Elves have their domain in the heart of the middle forests.
 
 All three races meet in the central trading town Riverport, a main source for quests.
+
+![](http://i60.tinypic.com/15xsf3q.png)
