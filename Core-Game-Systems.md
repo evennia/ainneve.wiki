@@ -1,5 +1,8 @@
 
 
+
+
+
 Ainneve uses a subset of the Open Adventure (OA) [Complete Rulebook](http://www.geekguild.com/openadventure/files/rulebook/v2/openadventure_beta_v2.pdf) (the 'red book') , and the [Basic Rulebook](https://github.com/openadventure/Open-Adventure/blob/master/rulebook/biem/openadventure_basic.pdf) (the 'blue book'). We do not implement all the parts to keep things simple, so you may see some discrepancies between this document and the OA rulebooks. 
 
 * [Character Creation](#character-creation)
@@ -10,13 +13,13 @@ Ainneve uses a subset of the Open Adventure (OA) [Complete Rulebook](http://www.
 	* [Talents](#talents)
 	* [Abilities](#abilities)
 	* [Attack and Defense](#attack-and-defense)
-	* [Leveling](#leveling)
-	* [Money and Equipment](#money-and-equipment)
-	* [Weight and Encumbrance](#weight-and-encumbrance)
-	* [Transport](#transport)
-	* [Time and Movement](#time-and-movement)
-	* [Combat](#combat)
-	* [Magic](#magic)
+* [Leveling](#leveling)
+* [Money and Equipment](#money-and-equipment)
+* [Weight and Encumbrance](#weight-and-encumbrance)
+* [Transport](#transport)
+* [Time and Movement](#time-and-movement)
+* [Combat](#combat)
+* [Magic](#magic)
 
 # Character Creation
 
@@ -134,7 +137,7 @@ Note that each ability can be an example of how to ‘code something’ in Evenn
 Attack number = (strength if melee, or perception if ranged) + (weapon damage number)
 Defense number = dexterity + (armor toughness number)
 
-## Leveling
+# Leveling
 Note that in OA characters *start at level 0*. 
 
 When characters gain a level they get more HP and more ability points, and access to more spells (if they have points in magic). Gaining levels requires experience points (XP):
@@ -147,14 +150,14 @@ XP awarded for mob kills = mob’s level * 10.
 
 OA recommends that the gamemaster (GM) divides the XP-to-level by 5 to get the amount of experience a characters should earn per ‘session’. We don’t really have a concept of session in muds but we can find a similar rule of thumb to calculate the experience curve over time. 
 
-## Money and Equipment
+# Money and Equipment
 OA uses copper, silver, and gold coins. 
 
 1 Gold = 100 Silver = 10000 Copper
 
 See the Weaponry and Armor tables in the rulebook for descriptions of items. We can choose a diverse subset of these. 
 
-## Weight and Encumbrance
+# Weight and Encumbrance
 In OA all items have a weight number. A weight equals 1 kilogram. 100 coins = 1 weight. 
 
 For every (strength * 2) weight a character carries they receive -1 Encumbrance penalty. 
@@ -166,17 +169,17 @@ Carry = strength * 10
 Lift = strength * 20
 Push or Pull = strength * 40
 
-## Transport
+# Transport
 OA has descriptions for horses, carts, etcetera. We can implement a riding horse and a war horse in the demo as vehicle examples. 
 
-## Time and Movement
+# Time and Movement
 
 OA has lots of rules for time and movement, better suited for small party tabletop play; we don’t need to use most of these. We can use movement costs by reducing movement speed over difficult terrain (see page 52 of beta v2).
 
-## Combat
+# Combat
 OA has a full set of combat rules, but we can implement a simpler subse. For example, see https://groups.google.com/d/msg/evennia/48PMDirb7go/ecQ-CXlhpDYJ .
 
-## Magic
+# Magic
 Magic spells require Mana Points (MP). 
 
 Mana Points = Magic Trait
