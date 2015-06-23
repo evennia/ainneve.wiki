@@ -18,6 +18,7 @@ Sublime Text 3 with Anaconda will automatically give you PEP8 errors as you code
 
 ## Example Sublime Configuration
 Here is my Sublime configuration:
+```json
     {
 	"auto_complete": false,
 	"caret_style": "solid",
@@ -60,3 +61,4 @@ Here is my Sublime configuration:
 	"word_wrap": true,
 	"wrap_width": 80
     }
+```
