@@ -4,7 +4,7 @@ This will outline the key pieces of how to code for Ainneve and make sure your c
 Some highlights of this:
 * Tabs are 4 spaces, and they are SPACES, not TABS
 * A blank line at the end of every file (no whitespace on this line)
-* 75 characters per line maximum
+* 79 characters per line maximum, except for docstrings and comments which are 72. 
 
 There are some other pieces that are fairly nitpicky. If you are going to make serious code contributions, please read up in full: https://www.python.org/dev/peps/pep-0008/
 
