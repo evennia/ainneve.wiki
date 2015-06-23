@@ -8,7 +8,7 @@ Some highlights of this:
 
 There are some other pieces that are fairly nitpicky. If you are going to make serious code contributions, please read up in full: https://www.python.org/dev/peps/pep-0008/
 
-# Naming Convention
+## Naming Convention
 Per allowed conventions by PEP8, we use lowercase and lower_case_with_underscore. All method names are lower_case_with_underscore and data in lists, dicts, etc are simply lowercase, as well as the variable names.
 
 If data may be presented to the user as-is, please format it appropriately for reading.
