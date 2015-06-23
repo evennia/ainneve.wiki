@@ -1,5 +1,6 @@
 We use PEP8 for everything in the Ainneve codebase.
 
+# PEP8
 Some highlights of this:
 * Tabs are 4 spaces, and they are SPACES, not TABS
 * A blank line at the end of every file (no whitespace on this line)
@@ -7,8 +8,10 @@ Some highlights of this:
 
 There are some other pieces that are fairly nitpicky. If you are going to make serious code contributions, just google PEP8.
 
+# Sublime Text
 Sublime Text 3 with Anaconda will automatically give you PEP8 errors as you code. You can follow this tutorial if using ST3: https://realpython.com/blog/python/setting-up-sublime-text-3-for-full-stack-python-development/
 
+## Example Sublime Configuration
 Here is my Sublime configuration:
     {
 	"auto_complete": false,
