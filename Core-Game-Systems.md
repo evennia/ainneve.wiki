@@ -1,3 +1,21 @@
+** Table of contents **
+
+* [Character Creation](#character-creation)
+	* [Overview](#overview)
+	* [Archetypes](#archetypes)
+	* [Races](#races)
+	* [Foci](#foci)
+	* [Talents](#talents)
+	* [Abilities](#abilities)
+	* [Attack and Defense](#attack-and-defense)
+	* [Leveling](#leveling)
+	* [Money and Equipment](#money-and-equipment)
+	* [Weight and Encumbrance](#weight-and-encumbrance)
+	* [Transport](#transport)
+	* [Time and Movement](#time-and-movement)
+	* [Combat](#combat)
+	* [Magic](#magic)
+
 Ainneve uses a subset of the Open Adventure (OA) [Complete Rulebook](http://www.geekguild.com/openadventure/files/rulebook/v2/openadventure_beta_v2.pdf) (the 'red book') , and the [Basic Rulebook](https://github.com/openadventure/Open-Adventure/blob/master/rulebook/biem/openadventure_basic.pdf) (the 'blue book'). We do not implement all the parts to keep things simple, so you may see some discrepancies between this document and the OA rulebooks. 
 
 # Character Creation
