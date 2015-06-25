@@ -1,5 +1,5 @@
 ## NPCs (mobs)
-See page 81+ in the OA rulebook for advice and calculations for creating mobs in the OA rules.
+See page 81+ in the [OA rulebook](http://www.geekguild.com/openadventure/files/rulebook/v2/openadventure_beta_v2.pdf) for advice and calculations for creating mobs in the OA rules.
 
 ## Quests
 We can implement three main quests, one for each Archetype (Combat, Subterfuge, and Magic). Three smaller tasks can comprise each quest, one for each level. 
