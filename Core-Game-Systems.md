@@ -127,7 +127,7 @@ Out of the 50 abilities OA lists in the Complete Rulebook (beta_v2), here is a u
 * Charisma Abilities
   - Animal Handle
   - Barter
-  - ?
+  - Leadership
 
 When 50 skills are available you distribute a number of +1’s equal to your character’s intelligence trait, and 10 -1’s. If we use about 15 skills instead we can distribute 3 -1’s and a number of +1’s equal to your intelligence divided by 3. 
 
