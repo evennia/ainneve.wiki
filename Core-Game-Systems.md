@@ -107,27 +107,28 @@ Note that in the complete OA rules you randomly choose talents, but for simplici
 ## Abilities
 OA uses Abilities, which aren’t really mud skills but any action your character takes during a tabletop game. However for our purposes we can use abilities as skills. 
 
-Out of the 50 abilities OA lists in the Complete Rulebook (beta_v2), here is a useful subset:
-* Strength Abilities
-  - Escape
-  - Melee (by weapon)
-  - Unarmed combat
-* Perception Abilities
-  - Lockpick
-  - Ranged combat (by weapon)
-  - Sense Danger
-* Intelligence Abilities
-  - Appraise
-  - Medicine
-  - Language (by culture)
-* Dexterity Abilities
-  - Dodge
-  - Sneak
-  - Throwing
-* Charisma Abilities
-  - Animal Handle
-  - Barter
-  - Leadership
+Out of the 50 abilities OA lists in the Complete Rulebook (beta_v2), here is a useful subset grouped by Trait:
+
+* Strength:
+  - Escape - in OA, the ability to free yourself from restraints and break free of jail cells. I think we may want to overload this as a combat flee ability as well. 
+  - Melee (by weapon) - skill in fighting with that specific weapon. Note in OA there is no general melee ability, so if you're great in daggers that doesn't mean you're good in swords. 
+  - Unarmed combat -  like melee
+* Perception
+  - Lockpick - opening a lock without a key
+  - Ranged combat (by weapon) - like melee
+  - Sense Danger - a subconscious knowing of when something bad will happen. In OA this passively buffs your Reflex Save. We may want to make this a semi-active ability so players can evaluate mobs and dangerous situations. 
+* Intelligence
+  - Appraise - determine the worth of an item
+  - Medicine - healing, curing conditions and removing poisons
+  - Language (by culture) - it could be cool to let characters understand speech/text of different cultures, perhaps for the quests. 
+* Dexterity
+  - Dodge - increases defense in combat
+  - Sneak - remaining unseen and unheard while moving
+  - Throwing - tossing an item or weapon
+* Charisma
+  - Animal Handle - calming and communicating with animals. Useful for riding, and perhaps pets/familiars?
+  - Barter - lowering the price of an item for sale
+  - Leadership - improve grouping
 
 When 50 skills are available you distribute a number of +1’s equal to your character’s intelligence trait, and 10 -1’s. If we use about 15 skills instead we can distribute 3 -1’s and a number of +1’s equal to your intelligence divided by 3. 
 
