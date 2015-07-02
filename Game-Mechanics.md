@@ -178,7 +178,7 @@ OA has descriptions for horses, carts, etcetera. We can implement a riding horse
 OA has lots of rules for time and movement, better suited for small party tabletop play; we don’t need to use most of these. We can use movement costs by reducing movement speed over difficult terrain (see page 52 of beta v2).
 
 # Combat
-OA has a full set of combat rules, but we can implement a simpler subse. For example, see https://groups.google.com/d/msg/evennia/48PMDirb7go/ecQ-CXlhpDYJ .
+OA has a full set of combat rules, but we can implement a simpler subset. For example, see https://groups.google.com/d/msg/evennia/48PMDirb7go/ecQ-CXlhpDYJ .
 
 # Magic
 Magic spells require Mana Points (MP). 
