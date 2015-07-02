@@ -1,21 +1,3 @@
-## NPCs (mobs)
-See page 81+ in the [OA rulebook](http://www.geekguild.com/openadventure/files/rulebook/v2/openadventure_beta_v2.pdf) for advice and calculations for creating mobs in the OA rules.
-
-## Quests
-We can implement three main quests, one for each Archetype (Combat, Subterfuge, and Magic). Three smaller tasks can comprise each quest, one for each level. 
-* Combat Quest
-  - Level 1 task
-  - Level 2 task
-  - Level 3 task
-* Subterfuge Quest
-  - Level 1 task
-  - Level 2 task
-  - Level 3 task
-* Magic Quest
-  - Level 1 task
-  - Level 2 task
-  - Level 3 task
-
 ## The World
 Ainneve is an island, lush and green, about 200 km at its widest and 300 km at its longest. It takes an average man on foot a little less than a week to travel its width and a little more than a week to travel its length.
 
@@ -26,3 +8,37 @@ The Kingdom of Man rules in the South and the East. The Dwarf Lords hold power i
 All three races meet in the central trading town Riverport, a main source for quests.
 
 ![](http://i60.tinypic.com/15xsf3q.png)
+
+## Quests and Area Design
+Ainneve has three main quests, one for each Archetype (Warrior, Scout, and Arcanist). Three tasks comprise each quest, one for each level. All of Ainneve's areas are built for the quests. There are three areas total, including the starting town Riverport. 
+
+### Quest Background
+A new bandit gang has seized control of Riverport's criminal underworld! The town leaders talk nervously among themselves that no commerce is now safe from this gang's predatory grasp.
+
+They've fortified an old merchant guildhouse down by the docks, and if the rumors are true they've filled it with loot. What's more the town's arcanists whisper that the bandits are stockpiling magical ingredients. Who are they? Where did they come from? Are the arcanists right? Does the gang have some sinister purpose in Riverport? 
+
+* Warrior Quest
+  - Level 1 task
+      - Fight your way into the bandit stronghold for loot, glory, or both!
+  - Level 2 task
+      - Find out who is the boss behind the bandits, track him down to his mountain lair. Fight his lieutenant. 
+  - Level 3 task
+      - Challenge the boss and eliminate the gang once and for all. 
+* Scout Quest
+  - Level 1 task
+      - Creep into the bandit stronghold and steal away their riches. 
+  - Level 2 task
+      - Sneak into the bandit's mountain hideout and spy out their plans. 
+  - Level 3 task
+      - Cleverly foil the bandit gang's plans. 
+* Arcanist Quest
+  - Level 1 task
+      - Find out if the arcanists are right and maybe take some of those ingredients for yourself!
+  - Level 2 task
+      - Discover the arcane mystery goes deeper than everyone thought, trace it to its source. 
+  - Level 3 task
+      - Defeat the mystical menace that threatens Riverport. 
+
+## NPCs (mobs)
+See page 81+ in the [OA rulebook](http://www.geekguild.com/openadventure/files/rulebook/v2/openadventure_beta_v2.pdf) for advice and calculations for creating mobs in the OA rules.
+
