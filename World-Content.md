@@ -21,6 +21,12 @@ All three races meet in the central trading town Riverport, a main source for qu
 ## Quests and Area Design
 Ainneve has three main quests, one for each Archetype (Warrior, Scout, and Arcanist). Three tasks comprise each quest, one for each level. All of Ainneve's areas are built for the quests. There are three areas total, including the starting town Riverport. 
 
+* Riverport
+* The bandit gang Riverport headquarters
+* The bandit mountain hideout
+
+See the quest information below for more. 
+
 ### Quest Background
 A new bandit gang has seized control of Riverport's criminal underworld! The town leaders talk nervously among themselves that no commerce is now safe from this gang's predatory grasp.
 
