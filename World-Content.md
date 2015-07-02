@@ -39,6 +39,12 @@ They've fortified an old merchant guildhouse down by the docks, and if the rumor
   - Level 3 task
       - Defeat the mystical menace that threatens Riverport. 
 
-## NPCs (mobs)
+### Area Design 
+
+#### Building Guidelines
+
+* Descriptions should be around 2-3 lines where a line is around 80 characters long, so about 25-40 words. 
+
+#### NPCs (mobs)
 See page 81+ in the [OA rulebook](http://www.geekguild.com/openadventure/files/rulebook/v2/openadventure_beta_v2.pdf) for advice and calculations for creating mobs in the OA rules.
 
