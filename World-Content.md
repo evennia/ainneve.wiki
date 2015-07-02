@@ -1,5 +1,3 @@
-** Table of contents **
-
 * [The World](#the-world)
 * [Quests and Area Design](#quests-and-area-design)
   * [Quest Background](#quest-background)
