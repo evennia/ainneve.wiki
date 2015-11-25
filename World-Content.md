@@ -26,7 +26,7 @@ Ainneve has three main quests, one for each Archetype (Warrior, Scout, and Arcan
 * The bandit gang Riverport headquarters
 * The bandit mountain hideout
 
-See the quest information below for more. 
+Also see the document at https://docs.google.com/document/d/10C6YXdniCYWOX0HlYtR5RW2EBlsqscJBCJnjVr_-0WQ/pub , referenced from the comment https://github.com/evennia/ainneve/issues/30#issuecomment-150485623 .
 
 ### Quest Background
 A new bandit gang has seized control of Riverport's criminal underworld! The town leaders talk nervously among themselves that no commerce is now safe from this gang's predatory grasp.
