@@ -111,18 +111,18 @@ Out of the 50 abilities OA lists in the Complete Rulebook (beta_v2), here is a u
 
 * Strength:
   - Escape - in OA, the ability to free yourself from restraints and break free of jail cells. I think we may want to overload this as a combat flee ability as well. 
-  - Melee (by weapon) - skill in fighting with that specific weapon. Note in OA there is no general melee ability, so if you're great in daggers that doesn't mean you're good in swords. 
-  - Unarmed combat -  like melee
+  - Climb - represents the proficiency in climbing difficult slopes or sheer walls. climb tests are repeated for every "turn" a character is hanging from a wall or structure.
+  - Jump - the ability to leap great distances such as across pits or over obstacles. encumbrance may affect jump distance.
 * Perception
   - Lockpick - opening a lock without a key
-  - Ranged combat (by weapon) - like melee
+  - Listen -  the ability to hear distant or quiet noises. Characters may listen intently near closed doors or long hallways for approaching enemies or other hushed activities. 
   - Sense Danger - a subconscious knowing of when something bad will happen. In OA this passively buffs your Reflex Save. We may want to make this a semi-active ability so players can evaluate mobs and dangerous situations. 
 * Intelligence
   - Appraise - determine the worth of an item
   - Medicine - healing, curing conditions and removing poisons
-  - Language (by culture) - it could be cool to let characters understand speech/text of different cultures, perhaps for the quests. 
+  - Survival - the ability to procure shelter, fire, food and drink in an otherwise inhospitable or untamed location
 * Dexterity
-  - Dodge - increases defense in combat
+  - Balance -  the ability to stay centered and not fall from a narrow ledge or walkway. It is a character's ability to keep their equilibrium even on unsteady terrain. 
   - Sneak - remaining unseen and unheard while moving
   - Throwing - tossing an item or weapon
 * Charisma
