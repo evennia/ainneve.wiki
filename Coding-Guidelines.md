@@ -78,11 +78,7 @@ Ainneve and Evennia both have automated "continuous integration" testing configu
 
 That said, conceptualizing and writing unit tests can be a bit tricky at first. Below are some links to more info about unit testing:
 
-* [Python unittest module docs][1]
-* Blog post: [Improve Your Python: Understanding Unit Testing][2]
+* [Python unittest module docs](https://docs.python.org/2/library/unittest.html)
+* Blog post: [Improve Your Python: Understanding Unit Testing](https://www.jeffknupp.com/blog/2013/12/09/improve-your-python-understanding-unit-testing/)
 
-So far, we have worked to cover as much of the Ainneve code base with tests as possible. It is strongly encouraged that contributors write unit tests for any code they submit. If you need help getting started writing tests, the best place to ask for help is the  [#evennia channel on freenode IRC][3].
-
- [1] https://docs.python.org/2/library/unittest.html  "unittest module docs"
- [2] https://www.jeffknupp.com/blog/2013/12/09/improve-your-python-understanding-unit-testing/ "unit testing best practices"
- [3] http://webchat.freenode.net/?channels=evennia  "#evennia IRC"
+So far, we have worked to cover as much of the Ainneve code base with tests as possible. It is strongly encouraged that contributors write unit tests for any code they submit. If you need help getting started writing tests, the best place to ask for help is the  [#evennia channel on freenode IRC](http://webchat.freenode.net/?channels=evennia).
