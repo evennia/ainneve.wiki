@@ -1,6 +1,3 @@
-
-# Development Roadmap
-
 ## Milestones
 
 * Character Generation System
