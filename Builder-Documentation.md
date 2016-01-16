@@ -17,9 +17,34 @@ The following color conventions have been established for the following game ele
 
 ## Rooms
 
+### IDs and Zoning
+
+Zones in Ainneve are handled in two ways, both within the room's unique ID-alias and with tags. Each room within a zone should have an assigned a two-digit numeric ID, and when using the `@dig` or `@tunnel` commands, builders should include one alias in the format `zonename#01` where the ID is 01. 
+
+All rooms in a zone should also be tagged with the zone as described in the Evennia [Zoning system tutorial](https://github.com/evennia/evennia/wiki/Zones). The ID-alias can then be used in the `@tag` command.
+
+```
+# @dig example
+#
+@dig/tel Town Square;square;riverport#01 = portal to riverport;portal;riverport,portal to limbo;portal;limbo
+#
+# set zone tag
+#
+@tag riverport#01 = riverport : zone
+#
+# @tunnel example
+#
+@tunnel n = Along Main Street;main street;riverport#02
+#
+# set zone tag
+#
+@tag riverport#02 = riverport : zone
+#
+```
+
 ### Details and Time-Based Descriptions
 
-The base room typeclass in Ainneve is based on the ExtendedRoom contributed module. This means that all rooms support the creation of room **details**, as well as descriptions that can vary based on season and time of day. 
+The base room typeclass in Ainneve is based on the `ExtendedRoom` contributed module. This means that all rooms support the creation of room **details**, as well as descriptions that can vary based on season and time of day. 
 
 In general, when creating a room that has details, it is a good idea to highlight the detail's key within the room description using a different color code. The detail's description is then created with the `@detail` command. Here's a sample batchcommand script:
 
