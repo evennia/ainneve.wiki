@@ -1,6 +1,6 @@
 ## Milestones
 
-* Character Generation System
+* ~~Character Generation System~~
 * Integrate Contrib Packages (ExtendedRoom at least, possibly others...)
 * Combat System, including commands for weapon-based abilities
 * NPC Shops 
