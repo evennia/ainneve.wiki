@@ -13,3 +13,7 @@
 
 * [[Coding-Guidelines]]
 * [[Game-Mechanics]]
+
+**Works in progress**
+
+* [[Combat proposal]]
