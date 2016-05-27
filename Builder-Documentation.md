@@ -13,7 +13,7 @@ See the [Spawner](https://github.com/evennia/evennia/wiki/Spawner) documentation
 
 ### Build Scripts
 
-We encourage the use of **batchcommand** scripts over **batchcode** scripts to allow all builders to work on world content without needing to necessarily know how to a lot of python. Build scripts are located in the `world/build/` directory.
+We encourage the use of **batchcommand** scripts over **batchcode** scripts to allow all builders to work on world content without needing to know a lot of Python. Build scripts are located in their respective area directories under `world/content`.
 
 See the [Batch Command Processor](https://github.com/evennia/evennia/wiki/Batch%20Command%20Processor) documentation for more details.
 
