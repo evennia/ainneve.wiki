@@ -37,28 +37,28 @@ See the _Evennia_ [Color](https://github.com/evennia/evennia/wiki/TextTags#color
 
 ### IDs and Zoning
 
-Zones in Ainneve are handled in two ways, both within the room's unique ID-alias and by setting a tag on each room. Rooms within a zone should have a two-digit numeric ID, and when using the `@dig` or `@tunnel` commands, builders should include one alias with the format `zonename#01` where the ID is 01. 
+Zones in Ainneve can be composed of multiple build scripts within the **world/content/** directory. Within a given build script, each room should be given a unique ID-alias. Rooms within a script should have a an id made up of a unique string (usually matching the script file's name), a pound sign, and a two-digit number. When using the `@dig` or `@tunnel` commands, builders should include one alias with this format, such as `scriptname#01`. 
 
-All rooms in a zone should also be tagged with the zone as described in the Evennia [Zoning system tutorial](https://github.com/evennia/evennia/wiki/Zones). 
+Zones are larger areas and are represented using Evennias tagging feature, as described in the Evennia [Zoning system tutorial](https://github.com/evennia/evennia/wiki/Zones). 
 
 The example below shows creation of rooms with ID-aliases. The ID-alias is then used in the `@tag` command.
 
 ```
-# example using @dig 
+# example using @dig from a build script named 'rp-square.ev'
 #
-@dig/tel Town Square;riverport#01 = riverport,limbo
+@dig/tel Town Square;rp-square#01 = riverport,limbo
 #
 # set zone tag
 #
-@tag riverport#01 = riverport : zone
+@tag rp-square#01 = riverport : zone
 #
 # example using @tunnel
 #
-@tunnel n = Along Main Street;main street;riverport#02
+@tunnel n = Along Main Street;main street;rp-square#02
 #
 # set zone tag
 #
-@tag riverport#02 = riverport : zone
+@tag rp-square#02 = riverport : zone
 #
 ```
 
