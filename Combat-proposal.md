@@ -8,7 +8,9 @@ A standard roll in OA results in a number from -5 to 5. We may change the standa
 
 ## Initiative, Surprise, and Perception
 
-* A combatant can gain Surprise if the adversary fails a perception check.
+* A combatant can gain Surprise if the adversary fails a perception check when the adversary initiates combat.
+* In OA rules, a representative from each party makes an Initiative roll that determines the order each party takes its turn. Turns are taken sequentially, and each combatant waits for the others to finish during the others' turns.
+* Proposal: instead of taking turns sequentially, we do an Initiative roll at the start of each turn, allow all combatants to declare their actions at the same time, and use the results of the Initiative roll to determine the order in which to apply actions and resolve combat for that turn.
 
 ## Range
 
@@ -20,20 +22,30 @@ A PC group can travel in a formation (e.g. tanks in front and ranged attackers i
 
 ### Combat action examples
 
+#### Free actions
+* Drop item
+* Lie prone
+* Speak
+* Emote
+* End spell
+
+#### Half-turn Actions
 * Unarmed attack
 * Melee attack
 * Ranged attack
 * Cast spell
 * Move on range field
-* Drop item
 * Get item
 * Wield item
 * Wear item
 * Use item
-* Change stance (standing, prone)
+* Stand from prone
 * Dodge
 * Aiming
 
+#### Full-turn Actions
+* Wrestle
+* Light a torch
 
 ## Unarmed attacks
 
