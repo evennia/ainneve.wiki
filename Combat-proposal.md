@@ -24,6 +24,8 @@ A PC group can travel in a formation (e.g. tanks in front and ranged attackers i
 
 Within a turn, characters involved in combat declare their actions. Actions can include any number of "free" actions, two "half-turn" actions, one "full-turn" action, or one "half-turn" and one "full-turn" action. In the last case, the full turn action will complete during the first half-turn of the character's next turn, and that character will only be able to enter the second half-turn's action in their next turn.
 
+We will not be implementing "Delayed Actions."
+
 ### Combat action examples
 
 #### Free actions
@@ -56,15 +58,17 @@ Within a turn, characters involved in combat declare their actions. Actions can 
 Use Dexterity trait as attack rating. 
 
 ### Examples of unarmed attacks
-* Kick 
-* Strike 
-* Wrestle
+
+* Kick - full turn action; -1 to attacker's defense next turn if the kick does not do at least 1 damage
+* Strike - quarter turn action; allows two attacks per half-turn action
+* Wrestle - full turn action; if successful, allows the attacker to change defender's wrestling position or perform martial throw (see p.88 OA Basic)
+* Tackle - full turn action; only valid if attacker previously moved at least 4 spaces toward defender; if successful, change wrestling position by 2 OR knockback 2 
+
+** Wrestling Positions **
 * standing
 * clinching
 * take-down
 * pinned
-* thrown (see p. 88 OA basic rules)
-* Tackle
 
 ### Melee attacks
 
@@ -85,13 +89,28 @@ If target within attack range:
 
 A combatant may choose to inflict a loss of Stamina points, rather than Health points, to subdue their opponent. 
 
+_Implementation question:_
+
+* Should this involve commands that change the state on a character, such as entering `subdue` to set your character to inflict damage against Stamina rather than Health, and entering `kill` to set the character back?
+* Or would it be better to have two separate commands that are always available, such as `subdue` and `attack`?
+
+The second option would be somewhat complicated for unarmed combat, which requires that the character specify whether they want to "strike", "kick", or attempt to "wrestle" the opponent.
 
 ### Power Points (PP)
 
-For every +1 on a standard roll the combatant earns 1 PP which can be used for attacks, defense, abilities and other effects. 
+For every +1 on a standard roll the combatant earns 1 PP which can be used for attacks, defense, abilities and other effects. This mechanic may require prompting characters for choices during combat resolution.
 
+### Movement
+
+OA rules allow a character to spend their entire allowance of MV points to move as a half-turn action, meaning a player can spend 2xMV in one turn. Since we are using more of a linear range field model, this may be a bit excessive (and would be awkward to track/implement, since MV point replenishment is already handled in `at_turn_start`. For initial implementation, let's allow characters to spend all of their MV points in a single half-turn action, but not replenish them mid-turn.
+
+OA rules also allow characters to spend SP to move additional spaces when they are out of MV points.
 
 ### Targeting
+
+Characters may opt to spend a half-turn action "Aiming" before their attack. When doing an Aimed Attack, after the attack roll but before damage is applied, a _1d6_ roll is made to determine which body part the aimed attack strikes, following the table in the _Basic Rulebook_. Once the target is determined, the attacker can then spend any PP they have to add or subtract 1 damage for each PP spent.
+
+There is also language that says at the GM's discretion, any attack could have a body part roll and corresponding damage modifier. _Question:_ should this be implemented on all attacks?
 
 The hit target modifies the damage done.  
 
