@@ -10,15 +10,18 @@ A standard roll in OA results in a number from -5 to 5. We may change the standa
 
 * A combatant can gain Surprise if the adversary fails a perception check when the adversary initiates combat.
 * In OA rules, a representative from each party makes an Initiative roll that determines the order each party takes its turn. Turns are taken sequentially, and each combatant waits for the others to finish during the others' turns.
-* Proposal: instead of taking turns sequentially, we do an Initiative roll at the start of each turn, allow all combatants to declare their actions at the same time, and use the results of the Initiative roll to determine the order in which to apply actions and resolve combat for that turn.
+* Each turn starts with allowing all combatants to declare their actions at the same time
+* An Initiative roll is done to determine the order in which to apply actions and resolve combat for that turn.
 
 ## Range
 
 Combat takes place on a range field, its length determined by the room’s terrain, size, and ambient conditions such as weather and light levels. The two sides in the battle start at opposite ends of the field. 
 
+Characters passing through the room must use a combat-initiating command to join (or a current combatant must target them from within the combat) at which point they are placed randomly at one end of the range field.
+
 ## Formations
 
-A PC group can travel in a formation (e.g. tanks in front and ranged attackers in back). If so, the group starts the battle arranged in the same way on the range field. 
+A PC group can travel in a formation (e.g. tanks in front and ranged attackers in back). If so, the group starts the battle arranged in the same way on the same end of the range field.
 
 ## Declaring Actions
 
@@ -34,6 +37,7 @@ We will not be implementing "Delayed Actions."
 * Speak
 * Emote
 * End spell
+* Change 'subdue' status
 
 #### Half-turn Actions
 * Unarmed attack
@@ -47,7 +51,6 @@ We will not be implementing "Delayed Actions."
 * Use item
 * Stand from prone
 * Dodge
-* Aiming
 
 #### Full-turn Actions
 * Wrestle
@@ -64,11 +67,13 @@ Use Dexterity trait as attack rating.
 * Wrestle - full turn action; if successful, allows the attacker to change defender's wrestling position or perform martial throw (see p.88 OA Basic)
 * Tackle - full turn action; only valid if attacker previously moved at least 4 spaces toward defender; if successful, change wrestling position by 2 OR knockback 2 
 
-** Wrestling Positions **
+**Wrestling Positions**
 * standing
 * clinching
 * take-down
 * pinned
+
+Combatants move up or down through the wrestling positions one at a time unless tackling, which moves an opponent from standing directly to take-down. Once pinned, an opponent is defenseless and cannot take any actions until released.
 
 ### Melee attacks
 
@@ -89,30 +94,35 @@ If target within attack range:
 
 A combatant may choose to inflict a loss of Stamina points, rather than Health points, to subdue their opponent. 
 
-_Implementation question:_
+Initiating combat with `subdue <target>`, as opposed to `kill <target>` will set the "subdue" flag on the character and change the nature of their attacks from targeting HP to targeting SP.
 
-* Should this involve commands that change the state on a character, such as entering `subdue` to set your character to inflict damage against Stamina rather than Health, and entering `kill` to set the character back?
-* Or would it be better to have two separate commands that are always available, such as `subdue` and `attack`?
-
-The second option would be somewhat complicated for unarmed combat, which requires that the character specify whether they want to "strike", "kick", or attempt to "wrestle" the opponent.
+Entering either `subdue` or `kill` are also available as free commands during combat to toggle a character's "subdue" flag.
 
 ### Power Points (PP)
 
-For every +1 on a standard roll the combatant earns 1 PP which can be used for attacks, defense, abilities and other effects. This mechanic may require prompting characters for choices during combat resolution.
+For every +1 on a standard roll the combatant earns 1 PP which can be used for attacks, defense, abilities and other effects. 
+
+Instead of following OA rules where PPs are only valid during the turn they are earned, we're going to try allowing characters to hang onto them, capped at 10, and spend them on abilities and/or effects during the action declarations phase.
 
 ### Movement
 
-OA rules allow a character to spend their entire allowance of MV points to move as a half-turn action, meaning a player can spend 2xMV in one turn. Since we are using more of a linear range field model, this may be a bit excessive (and would be awkward to track/implement, since MV point replenishment is already handled in `at_turn_start`. For initial implementation, let's allow characters to spend all of their MV points in a single half-turn action, but not replenish them mid-turn.
+Characters are allotted MV points at the start of each turn. MV points can be spent as a half-turn action to move along the range field. If movement points are exhausted, SP can be spent to move further in their place.
 
-OA rules also allow characters to spend SP to move additional spaces when they are out of MV points.
+### Fleeing
+
+Characters may flee combat as a full-turn action with a chance of succeeding based on an **escape** skill check.
+
+Room exits will not permit a character who is involved in combat to pass until they have successfully fled.
+
+Having escaped combat, a character is safe from being attacked again for 
+
+(**escape** + _std_roll_) * 2s
+
+where **escape** is the character's escape skill.
 
 ### Targeting
 
-Characters may opt to spend a half-turn action "Aiming" before their attack. When doing an Aimed Attack, after the attack roll but before damage is applied, a _1d6_ roll is made to determine which body part the aimed attack strikes, following the table in the _Basic Rulebook_. Once the target is determined, the attacker can then spend any PP they have to add or subtract 1 damage for each PP spent.
-
-There is also language that says at the GM's discretion, any attack could have a body part roll and corresponding damage modifier. _Question:_ should this be implemented on all attacks?
-
-The hit target modifies the damage done.  
+The hit target modifies the damage done. Damage assigned a target body part randomly or by weighted probability.
 
 * Legs and feet = 1x damage
 * Arms and hands = ½ x damage
