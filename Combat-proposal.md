@@ -4,14 +4,13 @@ Based on OA Basic rules (https://github.com/openadventure/Open-Adventure/blob/ma
 
 Turn-based. 
 
-A standard roll in OA results in a number from -5 to 5. We may change the standard roll for Ainneve but the important point is that it is a range from negative to positive. 
+A standard roll in OA results in a number from -5 to 5. It is occasionally referred to on this page as _std_roll_.
 
 ## Initiative, Surprise, and Perception
 
-* A combatant can gain Surprise if the adversary fails a perception check when the adversary initiates combat.
-* In OA rules, a representative from each party makes an Initiative roll that determines the order each party takes its turn. Turns are taken sequentially, and each combatant waits for the others to finish during the others' turns.
-* Each turn starts with allowing all combatants to declare their actions at the same time
-* An Initiative roll is done to determine the order in which to apply actions and resolve combat for that turn.
+* A combatant can gain Surprise if the adversary fails a perception check when the combatant initiates combat.
+* All combatants declare their actions at the same time at the start of each turn.
+* An Initiative roll is done to determine the order in which to apply actions and resolve combat for each turn.
 
 ## Range
 
