@@ -37,6 +37,8 @@ We will not be implementing "Delayed Actions."
 * Emote
 * End spell
 * Change 'subdue' status
+* Select equipment effect
+* Use instant equipment effect/action
 
 #### Half-turn Actions
 * Unarmed attack
@@ -50,6 +52,7 @@ We will not be implementing "Delayed Actions."
 * Use item
 * Stand from prone
 * Dodge
+* Use standard equipment action
 
 #### Full-turn Actions
 * Wrestle
@@ -97,11 +100,11 @@ Initiating combat with `subdue <target>`, as opposed to `kill <target>` will set
 
 Entering either `subdue` or `kill` are also available as free commands during combat to toggle a character's "subdue" flag.
 
-### Power Points (PP)
+### Power Points (PP) and Weapon Effects
 
-For every +1 on a standard roll the combatant earns 1 PP which can be used for attacks, defense, abilities and other effects. 
+For every +1 on a standard roll the combatant earns 1 PP which can be used to power weapon effects. Members of the **Warrior** archetype carry the advantage of starting each round with 2 PP prior to any attack rolls.
 
-Instead of following OA rules where PPs are only valid during the turn they are earned, we're going to try allowing characters to hang onto them, capped at 10, and spend them on abilities and/or effects during the action declarations phase.
+As the combat handler resolves each turn, any PPs earned in an attack are used to power any available effects on the weapon the character is carrying. Weapons may have more than one PP effect, and if so, commands will be available to select which effect is active at any one time.
 
 ### Movement
 
