@@ -33,30 +33,32 @@ We will not be implementing "Delayed Actions."
 #### Free actions
 * Drop item
 * Lie prone
-* Speak
-* Emote
-* End spell
-* Change 'subdue' status
-* Select equipment effect
-* Use instant equipment effect/action
+* End spell - managed by combat spells themselves
+* Select equipment effect - managed by equipment
+* Use instant equipment effect/action - managed by equipment
+* Speak - default implementation
+* Emote - rpsystem implementation
+* Pose - rpsystem implementation
 
 #### Half-turn Actions
-* Unarmed attack
-* Melee attack
-* Ranged attack
-* Cast spell
-* Move on range field
-* Get item
-* Wield item
-* Wear item
-* Use item
-* Stand from prone
+* Melee/Ranged attack
+* Kick attack
+* Strike attack
 * Dodge
-* Use standard equipment action
+* Move on range field
+* Stand from prone
+* Cast spell - managed by spells
+* Get item - subclass of default command
+* Wield item - subclass of default command
+* Wear item - subclass of default command
+* Use item - managed by items
+* Use standard equipment action - managed by equipment
 
 #### Full-turn Actions
 * Wrestle
+* Tackle
 * Light a torch
+* Flee
 
 ## Unarmed attacks
 
@@ -67,7 +69,7 @@ Use Dexterity trait as attack rating.
 * Kick - full turn action; -1 to attacker's defense next turn if the kick does not do at least 1 damage
 * Strike - quarter turn action; allows two attacks per half-turn action
 * Wrestle - full turn action; if successful, allows the attacker to change defender's wrestling position or perform martial throw (see p.88 OA Basic)
-* Tackle - full turn action; only valid if attacker previously moved at least 4 spaces toward defender; if successful, change wrestling position by 2 OR knockback 2 
+* Tackle - full turn action; only valid if attacker can move at least 4 spaces toward defender; if successful, change wrestling position by 2 OR knockback 2 
 
 **Wrestling Positions**
 * standing
