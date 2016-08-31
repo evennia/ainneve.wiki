@@ -195,22 +195,29 @@ Please see [the Character Creation Manual](https://github.com/openadventure/Open
 
 Please see the following example of a sample NPC. 
 ```Python
-SAMPLE_NPC = {  
-    "key": "a sample npc",  
-    "aliases": ["sample", "npc"],  
-    "tag": ["NPC"],  
-    "typeclass": "typeclasses.characters.NPC",  
-    "desc": "I'm a doctor Jim, not a bloody NPC",  
-    "traits": {'STR': 5, 'DEX': 5, 'PER': 5, 'CHA': 5, 'INT': 5, 'VIT': 5,  
-               'BM': 5, 'WM': 5, 'MAG': 10,  
-               'REFL': 5, 'FORT': 5, 'WILL': 5, 'ENC': 50,  
-               'HP': 5, 'MV': 5, 'SP': 5, 'LV': 1, 'ACT': 5,  
-               'ATKM': 5, 'DEF': 5, 'ATKR': 5, 'PP': 5, 'ATKU': 5},  
-    "skills": {'escape': 1, 'climb': 1, 'jump': 1,  
-               'lockpick': 1, 'listen': 1, 'sense': 1,  
-               'appraise': 1, 'medicine': 1, 'survival': 1,  
-               'balance': 1, 'sneak': 1, 'throwing': 1,  
-               'animal': 1, 'barter': 1, 'leadership': 1},  
-}  
+RABBIT = {
+    "key":"a rabbit npc",
+    "sdesc": "a small rabbit",
+    "tag": ["NPC"],
+    "typeclass": "typeclasses.characters.NPC",
+    "desc": "This is a small, fluffy white rabbit. It is likely harmless",
+    "traits": {'STR': 5, 'DEX': 5, 'PER': 5, 'CHA': 5, 'INT': 5, 'VIT': 5,
+               'BM': 5, 'WM': 5, 'MAG': 10,
+               'REFL': 5, 'FORT': 5, 'WILL': 5, 'ENC': 50,
+               'HP': 5, 'MV': 5, 'SP': 5, 'LV': 1, 'ACT': 5,
+               'ATKM': 5, 'DEF': 5, 'ATKR': 5, 'PP': 5, 'ATKU': 5},
+    "skills": {'escape': 1, 'climb': 1, 'jump': 1,
+               'lockpick': 1, 'listen': 1, 'sense': 1,
+               'appraise': 1, 'medicine': 1, 'survival': 1,
+               'balance': 1, 'sneak': 1, 'throwing': 1,
+               'animal': 1, 'barter': 1, 'leadership': 1},
+}
 ```
+### Key vs Sdesc 
+Both the key and the sdesc are important for NPCs. The key of course will be utilized for admin commands, such as @examine, and searches through the system. The sdesc will be what is displayed to the users and admins in the room. The sdesc is also utilized for say/pose/etc when the npc "does" various things. 
 
+### Tag
+The tag is of course utilized for various tags that might need to be utilized for categorization and tracking of NPCs. At this time, all that is required is that "NPC" be within the tags. 
+
+### Typeclass
+The typeclass for the vast majority of NPCs will always be typeclasses.characters.NPC
