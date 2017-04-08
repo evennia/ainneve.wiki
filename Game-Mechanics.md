@@ -193,11 +193,49 @@ OA uses several magic types; we can implement the subset of:
 
 When you choose points for your character’s Magic Trait you also decide how many points go into what magic type. 
 
-OA groups magic spells by tiers. You can use any spell from a tier equal to or less than your character level. For example a level 2 character can use tier 1 and tier 2 spells.
+OA groups magic spells by tiers. You can use any spell from a tier equal to or less than your character level. For example a level 2 character can use tier 0, tier 1, and tier 2 spells.
 
 OA uses a memorization mechanic where you only can cast a spell you’ve memorized, but for simplicity we can use mana points as the primary limiter on spell use. 
 
-Here is a subset of spells we can implement:
+## Spells
+
+### Black Magic
+
+**Tier 0**
+
+* Spell: _Arcane Bolt_
+  - Cost: 1 Black
+  - Casting Time: 1 half turn
+  - Duration: Instant
+  - Range: melee/reach/ranged
+  - Effect: Fires a bolt of arcane energy toward the target, striking them and doing **BM - DEF** damage.
+
+* Spell: _Itch_
+  - Cost: 1 Black
+  - Casting Time: 1 full turn
+  - Duration: 4 full turns
+  - Range: melee/reach/ranged
+  - Effect: Causes the target's skin to itch severely. Target makes a will save at casting time or lose 1d6-2 to their **DEF** trait unless they spend a full-turn action scratching.
+
+### White Magic
+
+**Tier 0**
+
+* Spell: _Heal_
+  - Cost: 1 White
+  - Casting Time: 1 full turn
+  - Duration: Instant
+  - Range: self or melee/touch
+  - Effect: Causes the target to gain 1d6-2 **HP**
+
+* Spell: _Stone Skin_
+  - Cost: 1 White
+  - Casting Time: 1 full turn
+  - Duration: 3 full turns
+  - Range: self
+  - Effect: Increases caster's **DEF** trait by 1d6-2 for three turns
+
+---
 * Black Magic
   - Tier 1
     - Fear
