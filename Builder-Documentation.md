@@ -169,31 +169,28 @@ To set the terrain property on the current room, use the `@terrain` command:
 @terrain = VEGETATION
 ```
 
-### Range Field
+### Capacity
  
-The size of a room for the purposes of combat and capacity is represented by the `range_field` property. The size of the range field is stored as a tuple of integers: `(<length>, <width>)`
- 
-The _length_ and _width_ components of the range field are handled differently it the combat system, with the _length_ property factoring in to ranged attacks, and the _width_ property indicating the number of characters that can pass each other at once in the room. 
+The capacity of a room is represented by its `max_chars` property, where `max_chars` can be any positive integer or zero, with zero indicating "unlimited."
 
-This property also determines the room's capacity, which is equal to its `<length>` multiplied by its `<width>`.
+By default, new rooms are created with their capacity set to `0`.
 
-By default, new rooms are created with a range field of `(3, 3)`, which results in a capacity of 9 characters.
-
-To set a room's range field, use the `@rangefield` command:
+To set a room's `max_chars` property, use the `@capacity` command:
 
 ```
-@rangefield = (4, 3)
+@capacity = 5
 ```
 
-# NPC Creation
+## NPC Creation
 
 NPC creation is handled utilizing the '@spawn' command. Available prototypes (see content/prototypes_mobs.py) will be displayed if no definition is given. 
 
 Please see [the Character Creation Manual](https://github.com/openadventure/Open-Adventure/blob/master/secondary_projects/custom_character_creation_manual/custom_character_creation_manual.pdf) for standard NPC definitions. 
 
-##Sample NPC
-
+### Sample NPC
+  
 Please see the following example of a sample NPC. 
+
 ```Python
 RABBIT = {
     "key":"a rabbit npc",
@@ -213,11 +210,15 @@ RABBIT = {
                'animal': 1, 'barter': 1, 'leadership': 1},
 }
 ```
-### Key vs Sdesc 
-Both the key and the sdesc are important for NPCs. The key of course will be utilized for admin commands, such as @examine, and searches through the system. The sdesc will be what is displayed to the users and admins in the room. The sdesc is also utilized for say/pose/etc when the npc "does" various things. 
 
-### Tag
-The tag is of course utilized for various tags that might need to be utilized for categorization and tracking of NPCs. At this time, all that is required is that "NPC" be within the tags. 
+#### Key vs Sdesc 
 
-### Typeclass
-The typeclass for the vast majority of NPCs will always be typeclasses.characters.NPC
+Both the key and the sdesc are important for NPCs. Builders can access the key with admin commands, such as `@examine`, and in system-wide searches. The sdesc is displayed to users and admins as the NPC's in-game description, so it can appear in `say`, `pose`, or `emote` actions involving the NPC. See the [RP System Contrib module's docstring](https://github.com/evennia/evennia/blob/master/evennia/contrib/rpsystem.py#L2) for more information.
+
+#### Tag
+
+All NPCs should be tagged with "NPC" at a minimum for easy retrieval. As we develop more game systems, it is likely that we'll be adding tags here for other new functionality.
+
+#### Typeclass
+
+The typeclass for the vast majority of NPCs will always be `typeclasses.characters.NPC`.
