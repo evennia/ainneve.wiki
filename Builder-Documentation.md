@@ -30,6 +30,8 @@ The following color conventions have been established for the certain game eleme
 * Damage - <span style="color:#f00;">Red</span> ( `|r` )
 * Toughness - <span style="color:#ff0;">Yellow</span> ( `|y` )
 * Range - <span style="color:#008000;">Dark Green</span> ( `|G` )
+* Places - <span style="color:#0f0;">Green</span> ( `|g` )
+* Details - <span style="background:#000;color:#fff">White</span> ( `|w` )
 
 See the _Evennia_ [Color](https://github.com/evennia/evennia/wiki/TextTags#colored-text) documentation for more information on color codes.
 
