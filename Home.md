@@ -6,6 +6,8 @@ This is the manual and design document for _**Ainneve**_, the example MUD built 
 
 Ainneve is a collaborative project, and we welcome new contributors. We manage our to-do list as Github [Issues](https://github.com/evennia/ainneve/issues), and we encourage people interested in getting involved to browse this list and comment on any they think sound interesting.
 
+New features should be built against the develop branch, and bug fixes should be built against the master branch, just like Evennia itself.
+
 ### Roles
 
 Even though we have taken steps to limit the scope of Ainneve and ensure that completing it is achievable, the task of building a complete game world and game systems is still a large one. We need contributors willing to work both as _Builders_ and as _Developers_. Builders and Developers work closely together to create game content. There is also no reason someone couldn't fulfill both roles at once if they have the ability and interest.
