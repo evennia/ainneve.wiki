@@ -1,6 +1,6 @@
 # Ainneve Documentation
 
-This is the manual and design document for _**Ainneve**_, the example MUD built from and for [Evennia](http://www.evennia.com). You can search the documentation as well as browse all pages alphabetically in the pages list on the right sidebar. If you have trouble with unclear documentation, please let us know on our [mailing list](https://groups.google.com/forum/#!categories/evennia/ainneve) or over [IRC](http://webchat.freenode.net/?channels=evennia).
+This is the manual and design document for _**Ainneve**_, the example MUD built from and for [Evennia](http://www.evennia.com). You can search the documentation as well as browse all pages alphabetically in the pages list on the right sidebar. If you have trouble with unclear documentation, please let us know in an [Issue](https://github.com/evennia/ainneve/issues) or over [Discord](https://discord.gg/jmeVqzzZbq).
 
 ## Get Involved
 
